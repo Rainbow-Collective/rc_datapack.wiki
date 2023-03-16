@@ -5,8 +5,8 @@ The Rainbow Collective Minecraft Datapack is created to ease certain annoying si
 
 Role play as a hippie vegetarian by refusing to kill anything or participate in strip mining.
 
-[Stonecutter Mill](https://github.com/Rainbow-Collective/rc_datapack/wiki/Stonecutter-Mill)
-[Lab Gems](https://github.com/Rainbow-Collective/rc_datapack/wiki/Lab-Grown-Gems)
+- [Stonecutter Mill](https://github.com/Rainbow-Collective/rc_datapack/wiki/Stonecutter-Mill)
+- [Lab Gems](https://github.com/Rainbow-Collective/rc_datapack/wiki/Lab-Grown-Gems)
 
 
 ## Frustrating Mistakes ##
