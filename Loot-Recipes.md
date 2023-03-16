@@ -48,7 +48,7 @@ For all of your renewable loot desires.
 </table>
 </html>
 
-## Horse Loot 
+# Horse Loot 
 
 **Saddle**
 
