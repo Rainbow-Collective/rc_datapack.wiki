@@ -5,6 +5,8 @@ The Rainbow Collective Minecraft Datapack is created to ease certain annoying si
 
 Role play as a hippie vegetarian by refusing to kill anything or participate in strip mining.
 
+[Lab Gems](https://github.com/Rainbow-Collective/rc_datapack/wiki/Lab-Grown-Gems)
+
 
 ## Frustrating Mistakes ##
 
