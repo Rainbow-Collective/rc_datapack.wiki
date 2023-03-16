@@ -19,4 +19,4 @@ There's no reason why the lad who can carry actual tons of gold can't break a ne
 
 Because eventually the world runs out of caves, make loot items a renewable resource.
 
-(Recipes)[https://github.com/Rainbow-Collective/rc_datapack/wiki/Loot-Recipes]
+[Recipes](https://github.com/Rainbow-Collective/rc_datapack/wiki/Loot-Recipes)
