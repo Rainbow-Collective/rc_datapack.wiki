@@ -25,7 +25,7 @@ For all of your renewable loot desires.
 
 </html>
 
-## **Elytra**
+## **Elytra** - 1.0.6 or above
 
 ![image](https://user-images.githubusercontent.com/7891125/228049925-eb9fafd3-ef62-4e6e-8841-40b3f89eacf8.png)
 
@@ -49,6 +49,102 @@ For all of your renewable loot desires.
 </tr>
 </table>
 </html>
+
+## Chainmail Armor - 1.0.6 or above
+
+### Boots
+
+![image](https://user-images.githubusercontent.com/7891125/228054284-7058d5f7-51a0-4428-9ff6-6156cfcd3665.png)
+
+<html>
+<table>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain</td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain </td>
+</tr>
+<tr>
+<td> _____ </td>
+<td> _____ </td>
+<td> _____ </td>
+</tr>
+</table>
+</html>
+
+### Chestplate
+![image](https://user-images.githubusercontent.com/7891125/228054666-fe5b9bf1-c59a-4298-be1a-0927ab8d42a1.png)
+
+<html>
+<table>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain </td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> Chain </td>
+<td> Chain</td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> Chain </td>
+<td> Chain</td>
+</tr>
+</table>
+</html>
+
+### Helmet
+
+![image](https://user-images.githubusercontent.com/7891125/228054402-cd1bbb92-84ef-43b9-9075-5cf6e273a8a1.png)
+<html>
+<table>
+<tr>
+<td> Chain </td>
+<td> Chain </td>
+<td> Chain</td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain </td>
+</tr>
+<tr>
+<td> _____ </td>
+<td> _____ </td>
+<td> _____ </td>
+</tr>
+</table>
+</html>
+
+### Leggings
+![image](https://user-images.githubusercontent.com/7891125/228054623-6264998b-bb04-4702-999e-4a8716b111fc.png)
+
+<html>
+<table>
+<tr>
+<td> Chain </td>
+<td> Chain </td>
+<td> Chain</td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain </td>
+</tr>
+<tr>
+<td> Chain </td>
+<td> _____ </td>
+<td> Chain </td>
+</tr>
+</table>
+</html>
+
 
 # Horse Loot 
 
