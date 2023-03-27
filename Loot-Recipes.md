@@ -27,23 +27,25 @@ For all of your renewable loot desires.
 
 ## **Elytra**
 
+![image](https://user-images.githubusercontent.com/7891125/228049925-eb9fafd3-ef62-4e6e-8841-40b3f89eacf8.png)
+
 
 <html>
 <table>
 <tr>
-<td> Phantom Membrane </td>
-<td> Ender Eye </td>
-<td> Phantom Membrane</td>
+<td> Chorus Flower </td>
+<td> Nether Star </td>
+<td> Chorus Flower</td>
 </tr>
 <tr>
 <td> Phantom Membrane </td>
-<td> Leather Chestplate </td>
+<td> Leather Tunic </td>
 <td> Phantom Membrane </td>
 </tr>
 <tr>
-<td> Phantom Membrane </td>
-<td> Popped Chorus Fruit</td>
-<td> Phantom Membrane </td>
+<td> Feather</td>
+<td> Honeycomb </td>
+<td> Feather </td>
 </tr>
 </table>
 </html>
