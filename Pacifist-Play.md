@@ -42,6 +42,10 @@ Leather may be obtained by baking Rotten Flesh. This recipe requires either the 
 
 Pure veganism roleplay can be achieved by making slime (agar agar) out of Kelp. This recipe requires a Craft Bench worktable.
 
+**Vines to String**
+
+In reality, wool is a more water efficient fiber than cotton. Wool is also excellently performant in a variety of temperature conditions, fire retardant, water resistant, and biodegradable. Shearing sheep is a necessary and painless step that prevents them from overheating in the summer. However if a player finds sheep resources unpalatable or they are roleplaying a lanolin allergy vines may be crafted into string using a Crafting Table.
+
 **Honey Syrup Bottle**
 
 In reality, Bees may decide to abandon a hive with an ineffective caretaker, and are free to leave at any time. Minecraft bees do not swarm. 
